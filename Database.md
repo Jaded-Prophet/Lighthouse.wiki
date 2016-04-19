@@ -4,8 +4,9 @@ For our database, we used Firebase, which not only stores each individual user�
 
 Setting up is as easy as creating a free account and installing the Firebase through npm and requiring it on the pages you need:
 
-npm install —save firebase
-var Firebase = require(‘firebase’)
+`npm install —save firebase
+var Firebase = require(‘firebase’)`
+
 
 Authentication
 Once you have a Firebase account set up and installed, you can easily set up authentication. We choose to authenticate our users with email and password. Logging in and signing up new users is as easy as using the examples on this page: https://www.firebase.com/docs/web/guide/login/password.html
