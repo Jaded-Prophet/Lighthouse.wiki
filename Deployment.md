@@ -1,5 +1,3 @@
-Deployment on Bitrise (bitrise.io)
-
 Before deploying on Bitrise, a continuous integration platform, certificates have to be set up through Apple Developer Account (iOS). 
 
 1. Apple Developer Account: set up certificates and register users and respective UDID of app. Enter into the Certificates, Identifiers & Profiles section and create the necessary certificates, app ids, register devices and complete the necessary provisioning profiles that links the devices.
